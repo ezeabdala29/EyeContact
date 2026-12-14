@@ -1,0 +1,22 @@
+# Build output and packaged app
+build/
+dist/
+tests/out/
+
+# Third-party binaries and sources (see README: Dependencies)
+libs/
+
+# Local tool state
+.claude/
+odd/
+__pycache__/
+
+# Test data not redistributed: personal recordings, a third-party video and
+# its frames, and evaluation weights with their own licence
+tests/data/real/
+tests/data/user_*.png
+tests/data/demo_video.avi
+tests/data/frame*.png
+tests/data/frame*_ref.txt
+tests/data/model_weights.pkl
+tests/data/face_landmarker.task
